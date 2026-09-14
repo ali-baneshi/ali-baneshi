@@ -24,7 +24,7 @@ I design systems around clear responsibilities, interfaces, and failure boundari
 
 ### Implementation and Validation
 
-I turn design decisions into small, testable pieces of software. I use modern development tools when they are useful, when they are useful, but generated code is never treated as proof of correctness.
+I turn design decisions into small, testable pieces of software. I use modern development tools when they are useful, but generated code is never treated as proof of correctness.
 
 Testing, code review, deterministic checks, and reproducible experiments are used to find out whether an implementation behaves as intended.
 
