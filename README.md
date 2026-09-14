@@ -44,6 +44,13 @@ A local-first command-line tool for inspecting repositories and producing struct
 
 It is intended to support repeatable analysis for developers, maintainers, reviewers, and CI workflows.
 
+### phca-v3
+
+An experimental architecture for perception, prediction, memory, and decision-making under explicit limits on computation, memory, and time.
+
+The project explores how an agent can make decisions when its resources are limited and its internal state must be managed deliberately.
+
+
 ## Technical Focus
 
 - **Languages:** Python, Rust
